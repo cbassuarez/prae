@@ -12,4 +12,4 @@
 ## Troubleshooting (common)
 - **PDF CORS** — host PDFs on the same origin, or ensure `Access-Control-Allow-Origin: *`.
 - **Autoplay** — browsers may block; require a user click to start audio.
-- **Base path 404** — on GitHub Pages project sites, set VitePress `base: '/praetorius/'`.
+- **Base path 404** — on an apex custom domain, set VitePress `base: '/'`. On GitHub Pages project sites, set it to that repository subpath.

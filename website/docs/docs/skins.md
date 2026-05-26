@@ -60,4 +60,4 @@ Kiosk operator defaults:
 - Motion: `Standard`
 - Menu access: bottom-right hotspot or `Cmd/Ctrl + Shift + O`
 
-See also: [Recipes](https://cbassuarez.github.io/praetorius/docs/recipes)
+See also: [Recipes](/docs/recipes)

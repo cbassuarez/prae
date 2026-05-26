@@ -126,7 +126,7 @@
       "links": [
         {
           "label": "Home",
-          "href": "cbassuarez.github.io/praetorius",
+          "href": "https://praetorius.dev",
           "external": true
         },
         {
@@ -136,7 +136,7 @@
         },
         {
           "label": "Contact",
-          "href": "cbassuarez.github.io",
+          "href": "https://praetorius.dev",
           "external": true
         }
       ]

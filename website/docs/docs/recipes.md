@@ -114,7 +114,7 @@ Add page-follow mapping to config
   }
 }
 ```
-See: [Page Follow](https://cbassuarez.github.io/praetorius/docs/pdf-audio)
+See: [Page Follow](/docs/pdf-audio)
 
 # Squarespace embed (hosted build)
 ```
@@ -128,4 +128,4 @@ prae preview
   ```html
   <section id="works-group"></section>
   ```
-See: [Squarespace Embed](https://cbassuarez.github.io/praetorius/docs/embedding)
+See: [Squarespace Embed](/docs/embedding)

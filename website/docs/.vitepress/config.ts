@@ -22,7 +22,7 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   appearance: true,
-  base: '/praetorius/',
+  base: '/',
   outDir: './.vitepress/dist',
 
   head: [
@@ -146,7 +146,7 @@ export default defineConfig({
   vite: {
     optimizeDeps: { include: ['pdfjs-dist'] },
     resolve: { alias: { '@components': componentsDir } },
-    plugins: [createPraeBuilderApiPlugin({ repoRoot, basePath: '/praetorius' })],
+    plugins: [createPraeBuilderApiPlugin({ repoRoot, basePath: '/' })],
     server: {
       fs: {
         allow: [repoRoot],

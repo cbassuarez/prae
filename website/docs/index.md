@@ -13,9 +13,9 @@ pageClass: home-page
     <h1>Score-centric works pages with synchronized audio and page-follow PDFs.</h1>
     <p>Deep links, skins, and a drop-in block for Squarespace or any static host.</p>
     <div class="prae-home-actions">
-      <a class="VPButton medium brand" href="/praetorius/builder">Build Portfolio</a>
-      <a class="VPButton medium alt" href="/praetorius/docs/getting-started">Install &amp; First Page</a>
-      <a class="VPButton medium alt" href="/praetorius/press/">Press Kit</a>
+      <a class="VPButton medium brand" href="/builder">Build Portfolio</a>
+      <a class="VPButton medium alt" href="/docs/getting-started">Install &amp; First Page</a>
+      <a class="VPButton medium alt" href="/press/">Press Kit</a>
     </div>
     <div class="prae-home-chips" aria-hidden="true">
       <span>Page-follow PDFs</span>
