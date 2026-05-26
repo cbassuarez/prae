@@ -8,10 +8,19 @@ const repoRoot = path.resolve(here, '..');
 const PORT = Number(process.env.PORT || 8787);
 const HOST = process.env.HOST || '0.0.0.0';
 
-const allowedOrigins = String(process.env.ALLOWED_ORIGINS || '*')
-  .split(',')
-  .map((value) => value.trim())
-  .filter(Boolean);
+const productionOrigins = [
+  'https://praetorius.dev',
+  'https://www.praetorius.dev',
+  'https://cbassuarez.github.io',
+];
+
+const allowedOrigins = Array.from(new Set([
+  ...productionOrigins,
+  ...String(process.env.ALLOWED_ORIGINS || '')
+    .split(',')
+    .map((value) => value.trim())
+    .filter(Boolean),
+]));
 
 function isOriginAllowed(origin) {
   if (!origin) return false;
