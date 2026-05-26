@@ -37,7 +37,7 @@ The Vite dev plugin is still wired up, so omitting `VITE_PRAE_BUILDER_API` keeps
 
 Required env vars on the Render service:
 
-- `ALLOWED_ORIGINS` — comma-separated list of origins permitted to call the bridge. For GitHub Pages: `https://cbassuarez.github.io`. Add custom domains as needed. Use `*` only for testing.
+- `ALLOWED_ORIGINS` — comma-separated list of origins permitted to call the bridge. For this site: `https://praetorius.dev,https://www.praetorius.dev,https://cbassuarez.github.io`. Use `*` only for testing.
 - `PORT` — Render sets this automatically.
 
 ## Wiring the frontend

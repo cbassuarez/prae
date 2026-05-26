@@ -13,6 +13,6 @@ services:
       - key: NODE_VERSION
         value: 20
       - key: ALLOWED_ORIGINS
-        value: https://cbassuarez.github.io
+        value: https://praetorius.dev,https://www.praetorius.dev,https://cbassuarez.github.io
       - key: NPM_CONFIG_PRODUCTION
         value: "false"
